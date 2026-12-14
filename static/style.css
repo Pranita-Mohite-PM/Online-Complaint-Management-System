@@ -1,0 +1,576 @@
+
+/* Common CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navigation */
+
+nav {
+    background: #1e3a5f;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #e3edfa;
+}
+
+.hero h1 {
+    color: #1e3a5f;
+    font-size: 38px;
+}
+
+.hero p {
+    color: #444;
+    font-size: 18px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+/* Cards */
+
+.sections {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.card h3 {
+    color: #1e3a5f;
+}
+
+/* Footer */
+
+footer {
+    background: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+
+
+
+/* Registration Page */
+
+.register-page {
+    text-align: center;
+    background: #f2f4f8;
+}
+
+.register-container {
+    background: white;
+    width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.register-container h2 {
+    color: #1e3a5f;
+}
+
+.register-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.register-container button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background: #1d4ed8;
+}
+
+.register-container a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+
+
+/* Login Page */
+
+.login-page {
+    text-align: center;
+    background: #f2f4f8;
+}
+
+.login-container {
+    background: white;
+    width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h2 {
+    color: #1e3a5f;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.login-container button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #1d4ed8;
+}
+
+.login-container a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+
+
+/* Admin Login Page */
+
+.admin-login-page {
+    background: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.admin-login-box {
+    background: white;
+    padding: 35px;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.admin-login-box h2 {
+    color: #1e3a5f;
+    margin-bottom: 25px;
+}
+
+.admin-login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.admin-login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.admin-login-box button:hover {
+    background: #2563eb;
+}
+
+
+
+
+/* User Dashboard */
+
+.dashboard-page {
+    background: #f2f4f8;
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard-container {
+    background: white;
+    width: 500px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container h2 {
+    color: #1e3a5f;
+    margin-bottom: 10px;
+}
+
+.dashboard-subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.dashboard-menu a {
+    display: block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.dashboard-menu a:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+.dashboard-menu a.logout {
+    background: #dc2626;
+}
+
+.dashboard-menu a.logout:hover {
+    background: #b91c1c;
+}
+
+.dashboard-message {
+    color: green;
+    font-weight: bold;
+}
+
+
+
+/* My Complaints Page */
+
+.my-complaints-page {
+    background: #f2f4f8;
+    text-align: center;
+}
+
+.my-complaints-container {
+    background: white;
+    width: 85%;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.my-complaints-container h2 {
+    color: #1e3a5f;
+}
+
+.my-complaints-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.my-complaints-container th,
+.my-complaints-container td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.my-complaints-container th {
+    background: #2563eb;
+    color: white;
+}
+
+.my-complaints-container a {
+    display: inline-block;
+    margin: 20px;
+    color: #2563eb;
+}
+
+.status-pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-progress {
+    color: blue;
+    font-weight: bold;
+}
+
+.status-resolved {
+    color: green;
+    font-weight: bold;
+}
+
+
+
+/* Submit Complaint Page */
+
+.complaint-page {
+    background: #f2f4f8;
+    text-align: center;
+}
+
+.complaint-container {
+    background: white;
+    width: 400px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.complaint-container h2 {
+    color: #1e3a5f;
+}
+
+.complaint-container input,
+.complaint-container textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.complaint-container textarea {
+    height: 120px;
+}
+
+.complaint-container button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.complaint-container button:hover {
+    background: #1d4ed8;
+}
+
+.complaint-container a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+
+
+
+
+/* Admin Dashboard Page */
+
+.admin-dashboard-page {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+}
+
+.admin-dashboard-page h1 {
+    color: #1e3a5f;
+    text-align: center;
+}
+
+.admin-dashboard-page h3 {
+    color: #333;
+    margin-top: 30px;
+}
+
+.admin-dashboard-page table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+.admin-dashboard-page th {
+    background: #1e3a5f;
+    color: white;
+    padding: 12px;
+}
+
+.admin-dashboard-page td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.admin-dashboard-page tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.admin-dashboard-page select {
+    padding: 7px;
+    border-radius: 5px;
+}
+
+.admin-dashboard-page button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.admin-dashboard-page button:hover {
+    background: #1d4ed8;
+}
+
+.admin-links {
+    margin: 20px 0;
+}
+
+.admin-links a,
+.clear-search {
+    color: #2563eb;
+    margin-right: 15px;
+}
+
+.admin-search-form {
+    margin: 20px 0;
+}
+
+.admin-search-form input {
+    padding: 8px;
+    width: 250px;
+}
+
+.admin-success-message {
+    color: green;
+    font-weight: bold;
+}
+
+.admin-no-complaints {
+    color: red;
+    font-weight: bold;
+}
+
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .register-container,
+    .login-container,
+    .admin-login-box,
+    .dashboard-container,
+    .complaint-container {
+        width: 85%;
+        margin: 30px auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .my-complaints-container {
+        width: 95%;
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    .admin-dashboard-page {
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    .my-complaints-container table,
+    .admin-dashboard-page table {
+        min-width: 650px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 8px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .sections {
+        padding: 25px 10px;
+    }
+}
+
+
+

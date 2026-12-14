@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Complaint Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Complaint System</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="/login-page">User Login</a>
+            <a href="/admin-login-page">Admin Login</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Online Complaint Management System</h1>
+
+        <p>
+            A simple platform to register complaints
+            and track their status online.
+        </p>
+
+        <a href="/login-page" class="btn">User Login</a>
+
+        <a href="/register-page" class="btn">Register Now</a>
+    </div>
+
+    <div class="sections" id="about">
+
+        <div class="card">
+            <h3>Submit Complaint</h3>
+            <p>Register your complaints online easily.</p>
+        </div>
+
+        <div class="card">
+            <h3>Track Status</h3>
+            <p>Check the current status of your complaints.</p>
+        </div>
+
+        <div class="card">
+            <h3>Admin Support</h3>
+            <p>Admin can manage and update complaints.</p>
+        </div>
+
+    </div>
+
+    <footer id="contact">
+        <p>Online Complaint Management System</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

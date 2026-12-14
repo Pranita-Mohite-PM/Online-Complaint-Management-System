@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="admin-login-page">
+
+    <div class="admin-login-box">
+        <h2>Admin Login</h2>
+
+        <form action="/admin-login" method="POST">
+
+            <input type="text" name="username"
+                   placeholder="Enter Admin Username" required>
+
+            <input type="password" name="password"
+                   placeholder="Enter Admin Password" required>
+
+                   <button type="submit">Login</button>
+        </form>
+        <br><br>
+              
+       <a href="/">Home</a>
+    </div>
+
+</body>
+</html>
